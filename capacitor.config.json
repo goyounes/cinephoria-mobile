@@ -1,0 +1,5 @@
+{
+  "appId": "com.cinephoria.app",
+  "appName": "Cinephoria",
+  "webDir": "../client/build"
+}
